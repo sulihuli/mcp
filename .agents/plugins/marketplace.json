@@ -1,0 +1,20 @@
+{
+  "name": "sulihuli",
+  "interface": {
+    "displayName": "SuliHuli"
+  },
+  "plugins": [
+    {
+      "name": "sulihuli",
+      "source": {
+        "source": "local",
+        "path": "./openai/sulihuli"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Data & Analytics"
+    }
+  ]
+}

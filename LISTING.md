@@ -1,54 +1,33 @@
-# SuliHuli MCP - listing copy
+# SuliHuli
 
-Texts for catalogs of MCP servers and agent plugins. Market: worldwide, English.
+## Claude
 
-## Name
+**Name** SuliHuli
 
-SuliHuli - EV specs MCP server
+**Tagline** Compare EV specs, range, charging and prices with sources and dates.
 
-## Tagline (60)
+**Description** Find and compare electric vehicles by range, charging, battery, market price and category ranking. Figures carry a source and date. Verified figures are marked and conflicting sources remain visible.
 
-EV specs, range and charging - with sources - for AI agents
+## ChatGPT and Codex
 
-## Short description (160)
+**Name** SuliHuli
 
-Electric vehicle specs, range by test cycle, DC charging, prices and rankings for AI agents. Each figure with its source link and date; verified figures marked.
+**Tagline** EV specs and comparisons
 
-## Description
+**Description** Find and compare electric vehicles by range, charging, battery, market price and category ranking. Figures carry a source and date. Verified figures are marked and conflicting sources remain visible.
 
-SuliHuli is an AI-first electric vehicle catalog. Its remote MCP server gives Claude, ChatGPT, Cursor, Codex, Gemini
-CLI and other agents structured EV data to answer buyer questions with numbers instead of guesses:
+## Microsoft 365 Copilot
 
-- **Range** by test cycle (WLTP, EPA, CLTC) with a WLTP-equivalent, so cars from different markets compare fairly.
-- **Charging**: DC 10-80 % time, battery capacity, charging power.
-- **Prices** per market and **rankings** with a public criterion: best everyday, long-range, family and performance EVs.
-- **Comparisons** of two to four models side by side, with a "which to pick" verdict.
+**Name** SuliHuli
 
-Figures carry a source link and the date it was read. Figures confirmed by a second independent source or a
-regulator are marked **verified**; conflicting sources are shown, not averaged. Photos come with author and licence.
+**Tagline** Compare EV range, charging and prices with sources and dates
 
-Remote Streamable HTTP, read-only, no sign-in, no API key, 60 requests per minute.
+**Description** Find and compare electric vehicles by range, charging, battery, market price and category ranking. Figures carry a source and date. Verified figures are marked and conflicting sources remain visible.
 
 ## Example prompts
 
-- What is the real-world range and DC charging time of the Hyundai Ioniq 6? Cite sources.
-- Compare the Hyundai Ioniq 5 and Kia EV6 on range, charging and price.
-- What are the best long-range electric cars right now?
+- What is the WLTP range of the Hyundai Ioniq 6, and where does the figure come from?
+- Compare the Tesla Model 3 and Hyundai Ioniq 6 on range, charging and price.
+- What are the best long-range electric cars?
 
-## Tags
-
-electric-vehicles, ev, ev-specs, ev-range, ev-charging, cars, automotive, comparison, rankings, data, mcp, mcp-server,
-remote-mcp
-
-## Category
-
-Data / Automotive / Search
-
-## Links
-
-- Server: https://sulihuli.com/api/mcp
-- Website: https://sulihuli.com
-- Docs for agents: https://sulihuli.com/llms.txt
-- Terms: https://sulihuli.com/terms · Privacy: https://sulihuli.com/privacy
-- Support: hello@sulihuli.com
-- Icon: assets/logo-512.png · Cover 1280x640: assets/cover.png
+## 5 вопросов отвечаем, 3 не отвечаем

@@ -1,11 +1,7 @@
-# SuliHuli plugin
+# SuliHuli
 
-The SuliHuli electric-vehicle catalog inside Claude Code and Cursor: specs, range by test cycle, charging, prices,
-rankings and comparisons - every figure with its source link and date, verified figures marked.
+Find and compare electric vehicles by range, charging, battery, market price and category ranking. Figures carry a source and date. Verified figures are marked and conflicting sources remain visible.
 
-- **MCP server** `sulihuli` - `https://sulihuli.com/api/mcp` (read-only, no sign-in).
-- **Skill** `sulihuli` - which door to use (MCP or HTTP API) and how to quote the data: source, status, test cycle.
+MCP: `https://sulihuli.com/api/mcp`. Privacy: https://sulihuli.com/privacy.
 
-Install in Claude Code:
-
-    /plugin install sulihuli --marketplace sulihuli/mcp
+Install in Claude Code: `claude plugin install sulihuli --marketplace sulihuli/mcp`.

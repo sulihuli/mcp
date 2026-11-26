@@ -1,7 +1,7 @@
 {
   "name": "sulihuli",
-  "version": "1.1.0",
-  "description": "Electric-vehicle catalog: search, one model, compare, rankings - every figure with its source link and date, verified figures marked.",
+  "version": "1.2.0",
+  "description": "Find and compare electric vehicles by range, charging, battery, market price and category ranking. Figures carry a source and date. Verified figures are marked and conflicting sources remain visible.",
   "mcpServers": {
     "sulihuli": {
       "httpUrl": "https://sulihuli.com/api/mcp"

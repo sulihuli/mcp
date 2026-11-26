@@ -3,7 +3,7 @@
   "name": "com.sulihuli/catalog",
   "title": "SuliHuli EV catalog",
   "description": "Electric-vehicle specs, prices, rankings and comparisons; every figure with its source and date.",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "websiteUrl": "https://sulihuli.com",
   "repository": {
     "url": "https://github.com/sulihuli/mcp",

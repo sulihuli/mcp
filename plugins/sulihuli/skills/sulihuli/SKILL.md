@@ -11,18 +11,12 @@ shown marked **unverified**. Conflicting figures are shown side by side, never a
 
 ## Which door to use
 
-1. **MCP tools** (this plugin connects the `sulihuli` server) - the first choice inside a conversation:
-   - `search_models` - find models by brand or model words (`query`), ranked by a use-case `preset`; filter by
-     `min_range_km`; pages of up to 50 (`limit`, `page`). Returns slugs - use them in the other tools.
-   - `get_model` - one model by `slug`: range per test cycle, charging, battery, prices per market, sources,
-     versions, photos with credits. The headline figures describe one named version; for another version pass
-     `version` (name words such as `long range awd`, or a key from the version list). Markdown plus structured fields.
-   - `compare_models` - two to four models (`slugs`) side by side with a "which to pick" verdict. Markdown.
-   - `list_categories` / `get_category_ranking` - the "best EV for ..." rankings and their public criterion.
+1. **MCP tools** (this plugin connects the `sulihuli` server) - the first choice inside a conversation.
 2. **HTTP API** when MCP is not connected or a script needs JSON - `https://sulihuli.com/api/v1/`:
    `models?q=<words>&page=<n>`, `models/<slug>`, `models/<slug>/charging`, `compare/<a>-vs-<b>`,
    `categories`, `categories/<slug>`. Add `?format=md` (or header `Accept: text/markdown`) for Markdown;
-   `?locale=de` or `?locale=zh` for another language. Index of everything: `https://sulihuli.com/llms.txt`.
+   `?locale=de` or `?locale=zh` for another language. Every address: `https://sulihuli.com/openapi.json`;
+   index of everything: `https://sulihuli.com/llms.txt`.
 
 Start from `search_models` when you only have a name: guessing a slug wastes a call. Every word of `query` must
 match, so on an empty answer retry with fewer words (the brand alone, or the model name alone) before saying a car
@@ -46,3 +40,18 @@ is not in the catalog. Prices are per market and per version - read them with `g
 Open access without a key: 60 requests per minute per address, model lists in pages of 50. Over the limit the server
 answers HTTP 429 with `Retry-After` - wait that many seconds, do not retry in a loop. Data and photos are given under
 the terms at `https://sulihuli.com/terms`; every response links them.
+
+## Tools
+
+| Tool | Purpose |
+| --- | --- |
+| `search` | Search every SuliHuli page |
+| `fetch` | Read a SuliHuli page whole |
+| `search_models` | Search and rank EVs |
+| `get_model` | Get one EV with sources |
+| `compare_models` | Compare EVs side by side |
+| `list_categories` | List 'best EV for' rankings |
+| `get_category_ranking` | Get a 'best EV for' ranking |
+| `get_incentives` | EV incentives by country |
+| `get_ownership_cost` | Cost to own and run an EV |
+| `get_changes` | EV launches and observed price changes |

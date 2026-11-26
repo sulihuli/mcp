@@ -5,17 +5,15 @@
     "email": "hello@sulihuli.com"
   },
   "metadata": {
-    "description": "SuliHuli plugins for Claude Code: the electric-vehicle catalog as MCP tools and a skill.",
-    "version": "1.1.0"
+    "description": "Compare EV specs, range, charging and prices with sources and dates.",
+    "version": "1.2.0"
   },
   "plugins": [
     {
       "name": "sulihuli",
       "source": "./plugins/sulihuli",
-      "description": "Electric-vehicle catalog: search, one model, compare, rankings - every figure with its source link and date.",
-      "version": "1.1.0",
-      "category": "data",
-      "homepage": "https://sulihuli.com"
+      "description": "Find and compare electric vehicles by range, charging, battery, market price and category ranking. Figures carry a source and date. Verified figures are marked and conflicting sources remain visible.",
+      "version": "1.2.0"
     }
   ]
 }
