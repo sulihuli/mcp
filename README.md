@@ -49,7 +49,7 @@ gemini extensions install https://github.com/sulihuli/mcp
 | Claude | [marketplace.json](.claude-plugin/marketplace.json) |
 | ChatGPT / Codex | [plugin.json](openai/sulihuli/plugin.json) · [marketplace.json](.agents/plugins/marketplace.json) |
 | Antigravity | [plugin.json](antigravity/sulihuli/plugin.json) |
-| Gemini CLI | [gemini-extension.json](gemini-extension.json) |
+| Gemini CLI | [gemini-extension.json](gemini-extension.json) · [Skills](skills/) |
 | Cursor | [plugin.json](.cursor-plugin/plugin.json) |
 | Kiro | [POWER.md](kiro/sulihuli/POWER.md) |
 | Kilo | [MCP.yaml](MCP.yaml) |

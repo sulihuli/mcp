@@ -24,10 +24,16 @@
 
 **Description** Find and compare electric vehicles by range, charging, battery, market price and category ranking. Figures carry a source and date. Verified figures are marked and conflicting sources remain visible.
 
-## Example prompts
+## 5 questions we answer
 
-- What is the WLTP range of the Hyundai Ioniq 6, and where does the figure come from?
-- Compare the Tesla Model 3 and Hyundai Ioniq 6 on range, charging and price.
-- What are the best long-range electric cars?
+- How long does the Kia EV9 take to charge from 10 to 80 percent on a DC fast charger?
+- What grant is there for buying an electric car in the UK?
+- How much does it cost to run a Kia EV6 for a year if I drive 12,000 miles?
+- Is the Kia EV9 range figure verified, and where does it come from?
+- I was watching electric car prices in early November. Has anything got cheaper or more expensive since then?
 
-## 5 вопросов отвечаем, 3 не отвечаем
+## 3 questions we don't answer
+
+- What's the weather in London today?
+- What engine oil should I use in a 2012 Toyota Corolla?
+- Give me a simple recipe for tomato soup.
