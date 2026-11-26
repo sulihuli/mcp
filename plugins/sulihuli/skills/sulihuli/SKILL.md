@@ -9,6 +9,14 @@ SuliHuli is a read-only catalog of electric vehicles. Every figure carries the p
 read. A figure confirmed by a second independent source or a regulator is marked **verified**; everything else is
 shown marked **unverified**. Conflicting figures are shown side by side, never averaged.
 
+## Scenarios
+
+For these two jobs follow the scenario skill instead of picking tools one by one:
+
+- **`choose-an-ev`** - a person choosing an electric car in their country: budget, range, incentives, cost to own.
+- **`build-on-sulihuli-api`** - a developer building on the API, MCP server or Markdown pages: first request without
+  a key, limits, attribution.
+
 ## Which door to use
 
 1. **MCP tools** (this plugin connects the `sulihuli` server) - the first choice inside a conversation.
@@ -50,8 +58,8 @@ the terms at `https://sulihuli.com/terms`; every response links them.
 | `search_models` | Search and rank EVs |
 | `get_model` | Get one EV with sources |
 | `compare_models` | Compare EVs side by side |
-| `list_categories` | List 'best EV for' rankings |
-| `get_category_ranking` | Get a 'best EV for' ranking |
+| `get_ranking` | Best EVs for a use case |
 | `get_incentives` | EV incentives by country |
 | `get_ownership_cost` | Cost to own and run an EV |
 | `get_changes` | EV launches and observed price changes |
+| `send_feedback` | Send SuliHuli feedback |

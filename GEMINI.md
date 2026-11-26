@@ -11,8 +11,8 @@ Find and compare electric vehicles by range, charging, battery, market price and
 | `search_models` | Search and rank EVs |
 | `get_model` | Get one EV with sources |
 | `compare_models` | Compare EVs side by side |
-| `list_categories` | List 'best EV for' rankings |
-| `get_category_ranking` | Get a 'best EV for' ranking |
+| `get_ranking` | Best EVs for a use case |
 | `get_incentives` | EV incentives by country |
 | `get_ownership_cost` | Cost to own and run an EV |
 | `get_changes` | EV launches and observed price changes |
+| `send_feedback` | Send SuliHuli feedback |

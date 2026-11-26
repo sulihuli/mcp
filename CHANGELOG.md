@@ -1,8 +1,8 @@
 # Changelog
 
-## 1.2.0
+## 1.3.0
 
-- MCP tools: `search`, `fetch`, `search_models`, `get_model`, `compare_models`, `list_categories`, `get_category_ranking`, `get_incentives`, `get_ownership_cost`, `get_changes`.
+- MCP tools: `search`, `fetch`, `search_models`, `get_model`, `compare_models`, `get_ranking`, `get_incentives`, `get_ownership_cost`, `get_changes`, `send_feedback`.
 - Agent Plugins, Claude, ChatGPT and Codex, Antigravity, Gemini CLI, Cursor, Kiro, Kilo, Cline and Devin packages.
 - Install links, MCP Registry manifest and catalog listing copy.
 

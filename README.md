@@ -4,9 +4,9 @@
 
 Find and compare electric vehicles by range, charging, battery, market price and category ranking. Figures carry a source and date. Verified figures are marked and conflicting sources remain visible.
 
-- **MCP** `https://sulihuli.com/api/mcp` (Streamable HTTP). No sign-in or API key. Read-only.
-- **MCP Registry** `com.sulihuli/catalog` · `1.2.0`
-- **Skills** [`sulihuli`](skills/sulihuli/SKILL.md)
+- **MCP** `https://sulihuli.com/api/mcp` (Streamable HTTP). No sign-in or API key. Audit and feedback tools can submit data.
+- **MCP Registry** `com.sulihuli/catalog` · `1.3.0`
+- **Skills** [`build-on-sulihuli-api`](skills/build-on-sulihuli-api/SKILL.md), [`choose-an-ev`](skills/choose-an-ev/SKILL.md), [`sulihuli`](skills/sulihuli/SKILL.md)
 
 ## Tools
 
@@ -17,11 +17,11 @@ Find and compare electric vehicles by range, charging, battery, market price and
 | `search_models` | Search and rank EVs |
 | `get_model` | Get one EV with sources |
 | `compare_models` | Compare EVs side by side |
-| `list_categories` | List 'best EV for' rankings |
-| `get_category_ranking` | Get a 'best EV for' ranking |
+| `get_ranking` | Best EVs for a use case |
 | `get_incentives` | EV incentives by country |
 | `get_ownership_cost` | Cost to own and run an EV |
 | `get_changes` | EV launches and observed price changes |
+| `send_feedback` | Send SuliHuli feedback |
 
 ## One-click installation
 
