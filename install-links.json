@@ -27,5 +27,9 @@
   "Replit": {
     "url": "https://replit.com/integrations?mcp=eyJkaXNwbGF5TmFtZSI6IlN1bGlIdWxpIiwiYmFzZVVybCI6Imh0dHBzOi8vc3VsaWh1bGkuY29tL2FwaS9tY3AifQ%3D%3D",
     "source": "https://docs.replit.com/features/mcp/overview#share-your-own-install-link"
+  },
+  "LM Studio": {
+    "url": "lmstudio://add_mcp?name=sulihuli&config=eyJ1cmwiOiJodHRwczovL3N1bGlodWxpLmNvbS9hcGkvbWNwIn0%3D",
+    "source": "https://lmstudio.ai/docs/app/mcp/deeplink"
   }
 }
